@@ -1,0 +1,42 @@
+desktop/src/main/tests/settings.test.ts
+  s_2a2ff8e12ac56f::t_8fa47a63c831d1 2-6,68-76
+desktop/src/main/trayManager.ts
+  s_2a2ff8e12ac56f::t_801de2bfa4b170 9,14,33-40,420-424,455-458,535-548,550
+desktop/src/main/tests/trayManager.test.ts
+  s_2a2ff8e12ac56f::t_d67d64577f2b1c 482
+  s_2a2ff8e12ac56f::t_b7134ac90090b8 492-499
+desktop/src/main/settings.ts
+  s_2a2ff8e12ac56f::t_76a83134c6a775 87-88,232-237,308,344
+desktop/src/preload/index.ts
+  s_2a2ff8e12ac56f::t_581403bfe42bb8 1331,1375
+desktop/src/main/index.ts
+  s_2a2ff8e12ac56f::t_81b65e2c512b0d 241,2786
+  s_2a2ff8e12ac56f::t_9b7fe62eda9f3c 107,763-769,2788-2790,2813
+  s_2a2ff8e12ac56f::t_7e7e460a7576ea 231-240,242-266,2976-2978
+desktop/src/renderer/tests/SettingsView.selfLearning.test.tsx
+  s_2a2ff8e12ac56f::t_62bb8054607778 308,445-469
+desktop/src/preload/api.d.ts
+  s_2a2ff8e12ac56f::t_d0501ff8e075bd 711,750
+desktop/src/main/workspaceComposerIpc.ts
+  s_2a2ff8e12ac56f::t_8734da046f5ed0 79-95,543,589-590
+desktop/src/renderer/components/settings/SettingsView.tsx
+  s_2a2ff8e12ac56f::t_f8ffd36cf0e8b4 1366,1399,2323-2341,2453,2475,3296-3310
+desktop/src/main/trayLock.ts
+  s_2a2ff8e12ac56f::t_6bbc96119105a6 37-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "0aabf3fd4ccddcbf174dc5c0e0bb05a2f86bce7e",
+  "prompts": {},
+  "sessions": {
+    "s_2a2ff8e12ac56f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019eb9c1-19f8-7aa2-b3fc-731242d872c6",
+        "model": "gpt-5.4"
+      },
+      "human_author": "xiamiavm <xiamivm@gmail.com>"
+    }
+  }
+}
