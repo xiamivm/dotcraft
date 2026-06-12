@@ -1,0 +1,21 @@
+desktop/src/main/trayManager.ts
+  s_2a2ff8e12ac56f::t_f65d3c2dab6a00 80-82,110-119
+desktop/src/main/tests/trayManager.test.ts
+  s_2a2ff8e12ac56f::t_73d923a7cd6003 75-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "a903e262297386710f0ecd9d7c69d8d042b59ba2",
+  "prompts": {},
+  "sessions": {
+    "s_2a2ff8e12ac56f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019eb9c1-19f8-7aa2-b3fc-731242d872c6",
+        "model": "gpt-5.4"
+      },
+      "human_author": "xiamiavm <xiamivm@gmail.com>"
+    }
+  }
+}
