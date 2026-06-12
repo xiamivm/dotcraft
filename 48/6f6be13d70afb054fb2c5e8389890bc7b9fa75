@@ -1,0 +1,29 @@
+desktop/src/renderer/tests/ThreePanel.test.tsx
+  s_b63619e4b1ace1::t_7c02c4836f4b97 81-83,88-89,183-192
+  s_b63619e4b1ace1::t_de92f4907ad44b 193-195
+  s_b63619e4b1ace1::t_49a6b171a8f5e3 2,80,84-87,182,196-215
+desktop/src/renderer/components/layout/ThreePanel.tsx
+  s_b63619e4b1ace1::t_157928989a617d 23,214,217-230
+  s_b63619e4b1ace1::t_c305e05012789c 22,80,213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "486f6be13d70afb054fb2c5e8389890bc7b9fa75",
+  "prompts": {},
+  "humans": {
+    "h_c0f04c52f23c30": {
+      "author": "xiamiavm <xiamivm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_b63619e4b1ace1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019eba25-7c51-7022-9bdf-7178205a9458",
+        "model": "gpt-5.4"
+      },
+      "human_author": "xiamiavm <xiamivm@gmail.com>"
+    }
+  }
+}
