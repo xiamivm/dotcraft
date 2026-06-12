@@ -1,0 +1,32 @@
+desktop/src/main/tests/trayManager.test.ts
+  s_2a2ff8e12ac56f::t_73d923a7cd6003 75-84
+desktop/package.json
+  s_2a2ff8e12ac56f::t_d5ee1fd4ecc416 109-111
+desktop/resources/tray-icon-macTemplate.svg
+  s_2a2ff8e12ac56f::t_9b0b078eeed9d0 2
+  s_2a2ff8e12ac56f::t_f5afab3b5c6b52 11
+  h_c0f04c52f23c30 1,3-10
+desktop/src/main/trayManager.ts
+  s_2a2ff8e12ac56f::t_801de2bfa4b170 9,14,33-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "fb078ba3e8af12358fde41ba098182ef4e32d105",
+  "prompts": {},
+  "humans": {
+    "h_c0f04c52f23c30": {
+      "author": "xiamiavm <xiamivm@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_2a2ff8e12ac56f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019eb9c1-19f8-7aa2-b3fc-731242d872c6",
+        "model": "gpt-5.4"
+      },
+      "human_author": "xiamiavm <xiamivm@gmail.com>"
+    }
+  }
+}
