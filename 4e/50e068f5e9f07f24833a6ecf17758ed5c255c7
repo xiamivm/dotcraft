@@ -1,0 +1,31 @@
+desktop/src/main/trayManager.ts
+  s_78b43384632e93::t_bad67a021929f2 19,178-188
+desktop/src/renderer/tests/App.initialWorkspaceStatus.test.tsx
+  s_78b43384632e93::t_62fec4c177f91a 426
+desktop/src/main/desktopActivation.ts
+  s_78b43384632e93::t_bad67a021929f2 59,65-67,91-94,111-112
+desktop/src/main/desktopActivationLock.ts
+  s_78b43384632e93::t_bad67a021929f2 1-87
+desktop/src/main/tests/desktopActivation.test.ts
+  s_78b43384632e93::t_bad67a021929f2 128-156
+desktop/src/main/tests/trayManager.test.ts
+  s_78b43384632e93::t_bad67a021929f2 23-26,60-61,120,423,501-522
+desktop/src/main/index.ts
+  s_78b43384632e93::t_bad67a021929f2 74-76,554,558,1187,1192,2354,2835-2836,2865-2870,2895-2896
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "4e50e068f5e9f07f24833a6ecf17758ed5c255c7",
+  "prompts": {},
+  "sessions": {
+    "s_78b43384632e93": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ebab3-3b67-78f1-84fe-cb2d80a964de",
+        "model": "gpt-5.4"
+      },
+      "human_author": "xiamiavm <xiamivm@gmail.com>"
+    }
+  }
+}
