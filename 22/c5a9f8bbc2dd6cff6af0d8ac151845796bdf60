@@ -1,0 +1,30 @@
+desktop/src/shared/addTabMenu.ts
+  s_78b43384632e93::t_5fb681d4a9c2d9 42-81
+desktop/src/renderer/tests/detailPanel.test.ts
+  s_78b43384632e93::t_5fb681d4a9c2d9 387,395-399,407-409,429,440,453,475
+  s_78b43384632e93::t_364abbf25392a1 412,418
+desktop/src/renderer/tests/AddTabPopupWindow.test.tsx
+  s_78b43384632e93::t_5fb681d4a9c2d9 36-37,44,49-50,56,60-61,67,71-73,76-78,87-90,95-103
+desktop/src/renderer/components/detail/AddTabPopupWindow.tsx
+  s_78b43384632e93::t_5fb681d4a9c2d9 1-2,23-26,28-32,35-37,40,44,49,51,53,59,66-67,94,98-99,112
+desktop/electron.vite.config.ts
+  s_78b43384632e93::t_a47022ac435976 27
+desktop/src/renderer/components/layout/DetailPanel.tsx
+  s_78b43384632e93::t_5fb681d4a9c2d9 11,14-19,76,128-132,187-190,315-321
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "22c5a9f8bbc2dd6cff6af0d8ac151845796bdf60",
+  "prompts": {},
+  "sessions": {
+    "s_78b43384632e93": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ebab3-3b67-78f1-84fe-cb2d80a964de",
+        "model": "gpt-5.4"
+      },
+      "human_author": "xiamiavm <xiamivm@gmail.com>"
+    }
+  }
+}
